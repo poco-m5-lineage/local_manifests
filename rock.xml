@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- Provisorio: revisoes lineage-23.0. A Fase 3 move para lineage-24.2. -->
+<!-- Revisoes lineage-24.2 (Fase 3, port em andamento). -->
 <manifest>
   <remote name="poco-m5-lineage"
           fetch="https://github.com/poco-m5-lineage" />
@@ -7,15 +7,15 @@
   <project name="android_device_xiaomi_rock"
            path="device/xiaomi/rock"
            remote="poco-m5-lineage"
-           revision="lineage-23.0" />
+           revision="lineage-24.2" />
   <project name="android_vendor_xiaomi_rock"
            path="vendor/xiaomi/rock"
            remote="poco-m5-lineage"
-           revision="lineage-23.0" />
+           revision="lineage-24.2" />
   <project name="android_hardware_xiaomi"
            path="hardware/xiaomi"
            remote="poco-m5-lineage"
-           revision="lineage-22.1" />
+           revision="lineage-24.2" />
   <project name="android_kernel_xiaomi_rock"
            path="kernel/xiaomi/rock"
            remote="poco-m5-lineage"
