@@ -27,5 +27,5 @@
   <project name="android_kernel_xiaomi_rock"
            path="kernel/xiaomi/rock"
            remote="poco-m5-lineage"
-           revision="rock-u-oss" />
+           revision="lineage-24.2" />
 </manifest>
